@@ -1,0 +1,26 @@
+body{
+    background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(84, 9, 121, 1) 35%, rgba(247, 213, 247, 1) 100%);
+    padding: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: aquamarine;
+    font-size: large;
+    
+}
+#pergunta1{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+button{
+    font-weight: bold;
+    height: 50px;
+    border-radius: 15px;
+}
+#pergunta2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
